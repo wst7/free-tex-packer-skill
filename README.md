@@ -10,7 +10,25 @@ Pack multiple images into sprite sheets (texture atlases) using [free-tex-packer
 
 ## Installation
 
+### As an agent skill
+
 ```bash
+skills add wst7/free-tex-packer-skill
+```
+
+After installation, run `npm install` inside the skill's directory. You can find it via:
+
+```bash
+skills ls
+```
+
+The model will automatically invoke this skill when you mention texture packing, sprite sheets, or game engine atlases.
+
+### Standalone (clone & run)
+
+```bash
+git clone https://github.com/wst7/free-tex-packer-skill.git
+cd free-tex-packer-skill
 npm install
 ```
 
@@ -67,6 +85,3 @@ node scripts/pack.js --exporter-list
 | `--format <fmt>` | `png` | Texture format: png / jpg / webp |
 | `--tinify <key>` | — | TinyPNG compression (needs API key) |
 
-## Skill usage
-
-This directory is a Reasonix skill. When installed, the model loads `SKILL.md` automatically whenever a user mentions texture packing, sprite sheets, or game engine atlases. Full configuration reference is in `SKILL.md`.
