@@ -1,0 +1,8 @@
+{
+  "name": "free-tex-packer-skill",
+  "private": true,
+  "description": "Skill dependency manifest for free-tex-packer",
+  "dependencies": {
+    "free-tex-packer-core": "^0.3.5"
+  }
+}
